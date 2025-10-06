@@ -61,21 +61,21 @@ void Update()
 ## Liên hệ vật lý
 Script này không sử dụng công thức vật lý trực tiếp (như lực, vận tốc, hoặc gia tốc). Tuy nhiên, việc sử dụng `Time.deltaTime` đảm bảo chuyển động xoay của camera độc lập với tốc độ khung hình, tạo cảm giác mượt mà. Công thức tính góc xoay có thể được biểu diễn như sau:
 
-```math
+$$
 \Delta \theta_x = - \text{mouseY} \cdot \text{mouseSensitivity} \cdot \Delta t
-```
-```math
+$$
+$$
 \Delta \theta_y = \text{mouseX} \cdot \text{mouseSensitivity} \cdot \Delta t
-```
+$$
 - Trong đó:
-  - \(\Delta \theta_x\): Góc xoay thay đổi theo trục x (lên/xuống).
-  - \(\Delta \theta_y\): Góc xoay thay đổi theo trục y (trái/phải).
-  - \(\text{mouseX}, \text{mouseY}\): Input từ chuột.
-  - \(\text{mouseSensitivity}\): Hệ số độ nhạy.
-  - \(\Delta t\): Thời gian giữa hai khung hình (`Time.deltaTime`).
+  - $\Delta \theta_x$: Góc xoay thay đổi theo trục x (lên/xuống).
+  - $\Delta \theta_y$: Góc xoay thay đổi theo trục y (trái/phải).
+  - $\text{mouseX}, \text{mouseY}$: Input từ chuột.
+  - $\text{mouseSensitivity}$: Hệ số độ nhạy.
+  - $\Delta t$: Thời gian giữa hai khung hình (`Time.deltaTime`).
 
-Góc \(\theta_x\) được giới hạn trong khoảng \([-90^\circ, 90^\circ]\):
+Góc $\theta_x$ được giới hạn trong khoảng $[-90^\circ, 90^\circ]$:
 
-```math
+$$
 \theta_x = \text{Clamp}(\theta_x + \Delta \theta_x, -90^\circ, 90^\circ)
-```
+$$
