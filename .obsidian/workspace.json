@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Unity/02-terrain/02-docs.md",
+                "file": "Design Patterns/Factory Method.md",
                 "mode": "preview",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "02-docs"
+              "title": "Factory Method"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Unity/02-terrain/02-docs.md",
+                "file": "Design Patterns/Factory Method.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Đề cương của 02-docs"
+              "title": "Đề cương của Factory Method"
             }
           }
         ],
@@ -185,9 +185,22 @@
   },
   "active": "47ddf51f0abe8226",
   "lastOpenFiles": [
+    "All.base",
+    "README.md",
+    "Design Patterns/Factory Method.md",
+    "Design Patterns/Prompt Grok.md",
+    "Design Patterns/Chưa đặt tên.md",
+    "Unity/04-picking-up-items/04-docs.md",
+    "Design Patterns",
+    "Unity/03-selecting-items-&-simple-AI/03-docs.md",
+    "Unity/03-selecting-items-&-simple-AI/SelectionManager.md",
+    "Unity/03-selecting-items-&-simple-AI/AI_Movement.md",
+    "Unity/03-selecting-items-&-simple-AI/InteractableObject.md",
+    "Unity/02-terrain/02-docs.md",
+    "Unity/04-picking-up-items",
+    "Unity/03-selecting-items-&-simple-AI",
     "Unity/01-player-movement/MouseMovement.md",
     "Unity/01-player-movement/01-docs.md",
-    "Unity/02-terrain/02-docs.md",
     "Unity/Prompt/Gemini.md",
     "Unity/02-terrain",
     "Unity/Prompt/Grok.md",
@@ -197,8 +210,6 @@
     "Unity/01-player-movement/Chưa đặt tên.base",
     "Chưa đặt tên 1.canvas",
     "Chưa đặt tên.canvas",
-    "All.base",
-    "README.md",
     "Chưa đặt tên.base",
     "Unity/01-player-movement",
     "Docker/learn-docker.md",
