@@ -1,3 +1,10 @@
+---
+tags:
+  - Unity
+  - Code
+  - SurvialGame
+---
+
 # InteractableObject
 
 ## Mục đích

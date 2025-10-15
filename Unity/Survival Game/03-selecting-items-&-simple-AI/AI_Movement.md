@@ -1,3 +1,9 @@
+---
+tags:
+  - Unity
+  - Code
+  - SurvialGame
+---
 # AI_Movement
 
 ## Mục đích

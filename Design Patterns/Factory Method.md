@@ -47,43 +47,43 @@ classDiagram
 using System;
 
 // Product
-public interface IVehicle
+public interface IProduct
 {
-    void Drive();
+    string GetName();
 }
 
 // ConcreteProduct
-public class Car : IVehicle
+public class ProductA : IProduct
 {
-    public void Drive() => Console.WriteLine("Driving a car.");
+    public string GetName() => "Product A";
 }
 
-public class Bike : IVehicle
+public class ProductB : IProduct
 {
-    public void Drive() => Console.WriteLine("Riding a bike.");
+    public string GetName() => "Product B";
 }
 
 // Creator
-public abstract class VehicleFactory
+public abstract class Creator
 {
-    public abstract IVehicle CreateVehicle();
+    public abstract IProduct FactoryMethod();
 
-    public void DeliverVehicle()
+    public string SomeOperation()
     {
-        IVehicle vehicle = CreateVehicle();
-        vehicle.Drive();
+        var product = FactoryMethod();
+        return $"Creator: Working with {product.GetName()}";
     }
 }
 
 // ConcreteCreator
-public class CarFactory : VehicleFactory
+public class ConcreteCreatorA : Creator
 {
-    public override IVehicle CreateVehicle() => new Car();
+    public override IProduct FactoryMethod() => new ProductA();
 }
 
-public class BikeFactory : VehicleFactory
+public class ConcreteCreatorB : Creator
 {
-    public override IVehicle CreateVehicle() => new Bike();
+    public override IProduct FactoryMethod() => new ProductB();
 }
 
 // Sử dụng
@@ -91,22 +91,104 @@ class Program
 {
     static void Main()
     {
-        VehicleFactory carFactory = new CarFactory();
-        carFactory.DeliverVehicle(); // Output: Driving a car.
+        Creator creatorA = new ConcreteCreatorA();
+        Console.WriteLine(creatorA.SomeOperation()); // Output: Creator: Working with Product A
 
-        VehicleFactory bikeFactory = new BikeFactory();
-        bikeFactory.DeliverVehicle(); // Output: Riding a bike.
+        Creator creatorB = new ConcreteCreatorB();
+        Console.WriteLine(creatorB.SomeOperation()); // Output: Creator: Working with Product B
     }
 }
 ```
 
-### 6. Khi nào dùng
+### 6. Ví dụ thực tế
+**Ví dụ thực tế**: Trong một ứng dụng quản lý nhà hàng, bạn cần tạo các loại món ăn (Food) khác nhau như Pizza, Sushi, hoặc Pasta. Mỗi loại món ăn có cách chế biến riêng, nhưng tất cả đều tuân theo một giao diện chung (ví dụ: chuẩn bị, nấu, và phục vụ). Factory Method sẽ giúp bạn tạo các món ăn mà không cần chỉ định lớp cụ thể trong mã nguồn, đồng thời dễ dàng mở rộng để thêm các món ăn mới trong tương lai.
+
+```csharp
+    public interface IPizza
+    {
+        decimal GetPrice();
+    }
+    public class HamAndMushroomPizza : IPizza
+    {
+        private decimal price = 8.5M;
+        public decimal GetPrice() { return price; }
+    }
+
+    public class DeluxePizza : IPizza
+    {
+        private decimal price = 10.5M;
+        public decimal GetPrice() { return price; }
+    }
+
+    public class SeafoodPizza : IPizza
+    {
+        private decimal price = 11.5M;
+        public decimal GetPrice() { return price; }
+    }
+
+    public class PizzaFactory
+    {
+        public enum PizzaType
+        {
+            HamMushroom, Deluxe, Seafood
+        }
+        public IPizza CreatePizza(PizzaType pizzaType)
+        {
+            IPizza pizza = null;
+            switch (pizzaType)
+            {
+                case PizzaType.HamMushroom:
+                    pizza = new HamAndMushroomPizza();
+                    break;
+                case PizzaType.Deluxe:
+                    pizza = new DeluxePizza();
+                    break;
+                case PizzaType.Seafood:
+                    pizza = new SeafoodPizza();
+                    break;
+            }
+            return pizza;
+        }
+    }
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+
+            PizzaType type = PizzaType.Seafood;
+            IPizza pizza;
+
+            //nomarl
+            if (type == PizzaType.Seafood)
+            {
+                pizza = new SeafoodPizza();
+            }
+            else if (type == PizzaType.Deluxe)
+            {
+                pizza = new DeluxePizza();
+            }
+            else
+            {
+                pizza = new HamAndMushroomPizza();
+            }
+
+            // by Factory method 
+            //pizza = PizzaFactory.CreatePizza(type);
+            Console.WriteLine(pizza.GetPrice().ToString());
+        }
+    }
+
+    }
+}
+```
+### 7. Khi nào dùng
 - Khi không biết trước loại đối tượng cụ thể nào cần tạo.
 - Khi muốn các lớp con tự quyết định cách tạo đối tượng.
 - Khi cần mở rộng hệ thống để hỗ trợ các loại đối tượng mới mà không sửa đổi mã hiện có.
 - Khi muốn tách logic tạo đối tượng khỏi logic sử dụng.
 
-### 7. Ưu/nhược
+### 8. Ưu/nhược
 **Ưu điểm**:
 - Tuân thủ nguyên tắc Open/Closed: Dễ dàng thêm các loại đối tượng mới.
 - Tăng tính linh hoạt và tái sử dụng mã.

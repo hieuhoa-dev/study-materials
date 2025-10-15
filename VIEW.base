@@ -1,0 +1,15 @@
+views:
+  - type: cards
+    name: SurvialGame
+    filters:
+      and:
+        - file.tags.contains("Doc")
+        - file.tags.contains("SurvialGame")
+    order:
+      - file.name
+      - tags
+    sort: []
+    imageAspectRatio: 0.5
+    cardSize: 210
+    image: note.tags
+    imageFit: ""

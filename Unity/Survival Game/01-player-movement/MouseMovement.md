@@ -1,3 +1,10 @@
+---
+tags:
+  - Unity
+  - Code
+  - SurvialGame
+---
+
 # MouseMovement.cs
 
 ## Mục đích

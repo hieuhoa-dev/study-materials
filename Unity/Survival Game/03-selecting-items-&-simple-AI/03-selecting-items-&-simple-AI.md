@@ -1,4 +1,11 @@
-Giới thiệu
+---
+tags:
+  - Doc
+  - Unity
+  - SurvialGame
+---
+
+## Giới thiệu
 Chào mừng bạn đến với hướng dẫn xây dựng game sinh tồn 3D trong Unity\! Trong phần 3 này, chúng ta sẽ tìm hiểu cách tạo tính năng **tương tác với vật thể** bằng Raycast và xây dựng hệ thống **AI đơn giản** cho các sinh vật di chuyển tự do trong môi trường game.
 
 -----

@@ -1,3 +1,9 @@
+---
+tags:
+  - Unity
+  - Code
+  - SurvialGame
+---
 # SelectionManager
 
 ## Mục đích

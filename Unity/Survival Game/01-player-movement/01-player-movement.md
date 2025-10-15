@@ -1,3 +1,9 @@
+---
+tags:
+  - Doc
+  - Unity
+  - SurvialGame
+---
 
 # Hướng dẫn Unity: Tạo nhân vật và di chuyển cơ bản cho game sinh tồn 3D
 

@@ -1,3 +1,10 @@
+---
+tags:
+  - Unity
+  - Code
+  - SurvialGame
+---
+
 # PlayerMovement
 
 ## Mục đích

@@ -1,4 +1,11 @@
-Giới thiệu
+---
+tags:
+  - Doc
+  - Unity
+  - SurvialGame
+---
+
+## Giới thiệu
 
 Chào mừng bạn trở lại với series hướng dẫn làm game sinh tồn 3D trong Unity! Ở phần 4 này, chúng ta sẽ tiếp tục phát triển tính năng tương tác bằng cách cho phép người chơi nhặt vật phẩm và bắt đầu xây dựng hệ thống Inventory cơ bản. Ngoài ra, chúng ta cũng sẽ khắc phục một số lỗi nhỏ từ các phần trước để trải nghiệm game mượt mà hơn.
 
