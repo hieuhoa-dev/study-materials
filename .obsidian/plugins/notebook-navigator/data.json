@@ -1,17 +1,18 @@
 {
   "startView": "navigation",
   "showTooltips": false,
+  "showTooltipPath": true,
   "homepage": null,
   "mobileHomepage": null,
   "useMobileHomepage": false,
   "autoRevealActiveFile": true,
   "autoRevealIgnoreRightSidebar": true,
-  "autoSelectFirstFileOnFocusChange": false,
   "fileVisibility": "documents",
   "excludedFolders": [],
   "excludedFiles": [],
   "dateFormat": "MMM d, yyyy",
   "timeFormat": "h:mm a",
+  "autoSelectFirstFileOnFocusChange": false,
   "navigationBanner": null,
   "showShortcuts": true,
   "showRecentNotes": true,
@@ -22,6 +23,7 @@
   "showIcons": true,
   "colorIconOnly": false,
   "showNoteCount": true,
+  "separateNoteCounts": true,
   "navIndent": 16,
   "navItemHeight": 28,
   "navItemHeightScaleText": true,
@@ -33,13 +35,11 @@
   "folderNoteName": "",
   "folderNoteProperties": [],
   "hideFolderNoteInList": true,
+  "pinCreatedFolderNote": false,
   "showTags": true,
-  "showTagsAboveFolders": false,
-  "showFavoriteTagsFolder": true,
   "showAllTagsFolder": true,
   "showUntagged": false,
-  "showUntaggedInFavorites": false,
-  "favoriteTags": [],
+  "tagSortOrder": "alpha-asc",
   "hiddenTags": [],
   "defaultFolderSort": "modified-desc",
   "listPaneTitle": "header",
@@ -78,6 +78,7 @@
     "featureResized",
     "feature"
   ],
+  "forceSquareFeatureImage": true,
   "useEmbeddedImageFallback": true,
   "externalIconProviders": {},
   "searchProvider": "internal",
@@ -247,7 +248,8 @@
   },
   "folderBackgroundColors": {},
   "folderSortOverrides": {
-    "Unity/Survival Game/01-player-movement": "title-asc"
+    "Unity/Survival Game/01-player-movement": "title-asc",
+    "Design Patterns": "title-asc"
   },
   "folderAppearances": {
     "Unity": {
@@ -267,8 +269,13 @@
     "#a24444"
   ],
   "lastShownVersion": "",
-  "latestKnownRelease": "1.5.4",
-  "lastAnnouncedRelease": "",
-  "lastReleaseCheckAt": 1760451903369,
-  "rootFolderOrder": []
+  "latestKnownRelease": "1.8.1",
+  "lastAnnouncedRelease": "1.6.3",
+  "lastReleaseCheckAt": 1763102459542,
+  "rootFolderOrder": [],
+  "rootTagOrder": [],
+  "showTagsAboveFolders": false,
+  "showFavoriteTagsFolder": true,
+  "showUntaggedInFavorites": false,
+  "favoriteTags": []
 }

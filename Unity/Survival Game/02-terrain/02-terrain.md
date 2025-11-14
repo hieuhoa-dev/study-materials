@@ -4,6 +4,7 @@ tags:
   - Unity
   - SurvialGame
 ---
+
 ##  Giới thiệu
 
 Chào mừng bạn đến với hướng dẫn tạo cảnh quan 3D trong Unity! Trong series hướng dẫn phát triển game sinh tồn này, chúng ta sẽ cùng nhau tạo ra một môi trường game sống động, từ việc định hình địa hình cho đến thêm cây cối, cỏ và các chi tiết khác. Bài hướng dẫn này tập trung vào việc sử dụng Terrain Tool mạnh mẽ của Unity để xây dựng một cảnh quan rộng lớn và đẹp mắt, là nền tảng cho thế giới game của bạn.

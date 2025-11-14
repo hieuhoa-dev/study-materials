@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Unity/Sharp Shooter Game/150. Nav Mesh Agent.md",
+                "file": "Unity/Survival Game/08-crafting system-script/08-crafting system-script.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "150. Nav Mesh Agent"
+              "title": "08-crafting system-script"
             }
           }
         ]
@@ -152,13 +152,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Unity/Sharp Shooter Game/150. Nav Mesh Agent.md",
+                "file": "Unity/Survival Game/08-crafting system-script/08-crafting system-script.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Đề cương của 150. Nav Mesh Agent"
+              "title": "Đề cương của 08-crafting system-script"
             }
           }
         ],
@@ -166,7 +166,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 303.5
+    "width": 302.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -182,42 +182,43 @@
   },
   "active": "ff37013006d04b57",
   "lastOpenFiles": [
-    "Unity/Sharp Shooter Game/151. Agent Jump & Drop Heigh.md",
-    "Unity/Sharp Shooter Game/149. First Person Starter Asset.md",
-    "Unity/Sharp Shooter Game/150. Nav Mesh Agent.md",
+    "Unity/Survival Game/07-crafting-system-ui/07-crafting-system-ui.md",
     "Unity/Survival Game/06-inventory-system/06-inventory-system.md",
+    "Unity/Survival Game/08-crafting system-script/08-crafting system-script.md",
+    "Unity/Survival Game/08-crafting system-script",
+    "Unity/Sharp Shooter Game/Info more.md",
+    "Unity/Survival Game/07-crafting-system-ui",
+    "Unity/Survival Game/05-inventory-system/05-inventory-system.md",
+    "Unity/Survival Game/02-terrain/02-terrain.md",
     "Regex/Regex Docs.md",
-    "Git/learn-git.md",
-    "VIEW.base",
+    "Unity/Sharp Shooter Game/Chưa đặt tên.md",
+    "Unity/Sharp Shooter Game/154. Shoot Input.md",
+    "Unity/Sharp Shooter Game/152. Equip a Gun.md",
+    "Unity/Sharp Shooter Game/149. First Person Starter Asset.md",
+    "doc-report.md",
     "README.md",
+    "Design Patterns/Facade Design.md",
+    "Design Patterns/Factory Method.md",
+    "Unity/Sharp Shooter Game/151. Agent Jump & Drop Heigh.md",
+    "Unity/Survival Game/04-picking-up-items/04-picking-up-items.md",
+    "Unity/Survival Game/01-player-movement/PlayerMovement.md",
+    "Unity/Sharp Shooter Game/150. Nav Mesh Agent.md",
+    "VIEW.base",
+    "Git/learn-git.md",
     "Unity/Survival Game/Prompt/Gemini.md",
     "2025-10-15.md",
-    "Unity/Survival Game/05-inventory-system/05-inventory-system.md",
-    "Unity/Survival Game/04-picking-up-items/04-picking-up-items.md",
     "Unity/Survival Game/03-selecting-items-&-simple-AI/SelectionManager.md",
     "Unity/Survival Game/03-selecting-items-&-simple-AI/InteractableObject.md",
     "Unity/Survival Game/03-selecting-items-&-simple-AI/AI_Movement.md",
     "Unity/Survival Game/03-selecting-items-&-simple-AI/03-selecting-items-&-simple-AI.md",
-    "Unity/Survival Game/02-terrain/02-terrain.md",
-    "Unity/Survival Game/01-player-movement/PlayerMovement.md",
-    "Unity/Survival Game/01-player-movement/MouseMovement.md",
-    "Unity/Survival Game/01-player-movement/01-player-movement.md",
-    "Biến và hàm quan trọng.md",
     "Chưa đặt tên.canvas",
     "Chưa đặt tên 1.canvas",
     "All.base",
-    "Chưa đặt tên.md",
     "Chưa đặt tên",
     "Unity/Survival Game/06-inventory-system",
     "Unity/Survival Game/05-inventory-system",
     "Unity/Survival Game",
     "Unity/Sharp Shooter Game",
-    "Design Patterns/Tổng Quan.md",
-    "Docker/learn-docker.md",
-    "Design Patterns/Facade Design.md",
-    "Design Patterns/Singleton Pattern.md",
-    "Chưa đặt tên 1.base",
-    "Chưa đặt tên 2.base",
-    "Regex"
+    "Chưa đặt tên 1.base"
   ]
 }
